@@ -4,14 +4,16 @@
   "description": "Employee database search application",
   "main": "backend/server.js",
   "engines": {
-    "node": "18.x or higher"
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
   },
   "scripts": {
-    "start": "node backend/server.js",
-    "dev": "nodemon backend/server.js"
+    "start": "node ./backend/server.js",
+    "dev": "nodemon ./backend/server.js"
   },
   "author": "dinudg",
   "license": "ISC",
+  "dependencies": {},
   "devDependencies": {
     "nodemon": "^3.1.10"
   }
